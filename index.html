@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Mamá, rebobina: para la hija</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Doce cintas para que tu madre te cuente quién era antes de ti.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Un regalo para que se lo hagas a tu madre">
+<meta property="og:description" content="Doce cintas para que te cuente quién era antes de ti.">
+<meta property="og:url" content="https://bystreetgfx-boop.github.io/rebobina/">
+<meta property="og:image" content="https://bystreetgfx-boop.github.io/rebobina/img/rebobina-512.png">
+<meta name="theme-color" content="#f6a9be">
+<link rel="icon" href="img/rebobina-192.png">
+<link rel="apple-touch-icon" href="img/rebobina-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700..800&family=Figtree:wght@400;600;700&family=Kalam:wght@400;700&display=swap">
+<link rel="stylesheet" href="css/rebobina.css">
+</head>
+<body>
+<main class="hija">
+  <header>
+    <h1>Mamá, rebobina</h1>
+    <canvas id="cinta" width="1000" height="630" role="img" aria-label="Una cinta de casete que pone Para mamá"></canvas>
+    <p>Un radiocasete con doce cintas y 116 preguntas, para que tu madre te cuente quién era antes de ti y quién es ahora. Contesta con su voz o escribiendo, sin apuntarse a nada.</p>
+  </header>
+
+  <section id="llegadas" hidden>
+    <h2>Lo que te ha grabado</h2>
+    <p id="cuenta"></p>
+    <a class="tecla sola roja" href="cinta/?leer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg><span>Escuchar las cintas</span></a>
+  </section>
+
+  <section class="regalar">
+    <h2>1. Mándaselo</h2>
+    <p>Esto es lo primero que va a leer. Déjalo así o cámbialo.</p>
+    <label>Tu mensaje<textarea id="dedicatoria" rows="5" maxlength="500"></textarea></label>
+    <label>Firmado<input id="firma" maxlength="60" autocomplete="off"></label>
+    <button class="tecla sola roja" id="mandar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.500 3.500 22 12 2.500 20.500 5.500 13.200 14 12 5.500 10.800z"/></svg><span>Mandárselo a mi madre</span></button>
+    <p id="mandado" role="status"></p>
+    <p><a id="ver" href="cinta/?regalo">Verlo antes como lo verá ella</a></p>
+  </section>
+
+  <section>
+    <h2>2. Escúchala</h2>
+    <p>Cuando acabe una cinta, tu madre toca «Mandar» y te llega un archivo por WhatsApp. Guárdalo y ábrelo aquí.</p>
+    <label class="tecla sola" for="archivo"><span>Abrir lo que me ha mandado</span></label>
+    <input type="file" id="archivo" multiple>
+    <p id="estado" role="status"></p>
+    <p class="pista">Lo que cuenta se queda en su aparato y en el tuyo. No pasa por ningún servidor nuestro.</p>
+  </section>
+</main>
+<script type="module" src="js/hija.js"></script>
+</body>
+</html>
