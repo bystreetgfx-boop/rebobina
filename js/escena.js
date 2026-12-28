@@ -435,6 +435,7 @@ export async function crearEscena({ canvas, cintas, preguntas, quieto = false, a
   function medir() {
     vw = canvas.clientWidth || 1; vh = canvas.clientHeight || 1;
     render.setSize(vw, vh, false); camara.aspect = vw / vh;
+    POSES.mano.alto = vw > 620 ? 2.5 : 1.2; // en pantalla grande cabe el aparato entero detrás
   }
   new ResizeObserver(medir).observe(canvas); medir();
   function colocarCamara() {
